@@ -16,7 +16,7 @@ NetBSD 是 NetBSD 基金会的注册商标。
 
 ## 摘要
 
-这是 FreeBSD 的常见问题解答（FAQ）。我们力求让这份 FAQ 尽可能翔实。
+这是 FreeBSD 的常见问题解答（FAQ）。我们已尽一切努力让这份 FAQ 提供尽可能多的信息。
 
 ## 1. 介绍
 
@@ -28,7 +28,7 @@ NetBSD 是 NetBSD 基金会的注册商标。
 
 FreeBSD 是一款多用途的开源类 UNIX® 操作系统，以出色的稳定性、安全性和性能著称。它由一个专注的志愿者社区开发，基于伯克利软件发行版（BSD）UNIX 操作系统。
 
-FreeBSD 提供强大且可定制的环境，适用于从服务器、嵌入式系统到桌面和网络设备的各种应用。它坚守开源原则，确保开发过程透明且协作顺畅，因而成为追求可靠且高度可适配操作系统的用户的可信之选。
+FreeBSD 提供强大且可定制的环境，适用于从服务器、嵌入式系统到桌面和网络设备的各种应用。它坚守开源原则，确保开发过程透明且协作，因而成为追求可靠且高度可适配操作系统的用户的可信之选。
 
 ### 1.2. 为什么叫 FreeBSD？
 
@@ -40,7 +40,7 @@ FreeBSD 提供强大且可定制的环境，适用于从服务器、嵌入式系
 
 FreeBSD 项目的目标清晰而坚定：提供一个高质量的开源类 UNIX 操作系统，在性能、安全性和稳定性方面表现优异。
 
-它旨在提供一个多用途平台，满足从服务器、工作站到嵌入式系统乃至更广泛领域的计算需求。FreeBSD 的开发秉持坚定的开源原则，营造协作的环境，全球开发者社区的贡献共同塑造并完善这一操作系统。正是对质量、自由和可靠性的执着，让 FreeBSD 与众不同，并推动它作为开源项目不断取得成功。
+它旨在提供一个多用途平台，满足从服务器、工作站到嵌入式系统乃至更广泛领域的计算需求。FreeBSD 的开发秉持坚定的开源原则，营造协作环境，全球开发者社区的贡献共同塑造并完善这一操作系统。正是对质量、自由和可靠性的执着，让 FreeBSD 与众不同，并推动它作为开源项目不断取得成功。
 
 ### 1.4. FreeBSD 适合哪些使用场景？
 
@@ -84,7 +84,7 @@ FreeBSD 是一款强大且多用途的操作系统，可以根据用户和管理
 
 如果某个应用程序只在某一种操作系统上提供，那么该操作系统就无法被简单地替代。
 
-从其他类 UNIX 环境迁移到 FreeBSD 的用户会觉得 FreeBSD 很相似。而非 UNIX 用户，例如 Windows® 用户，则应预期需要额外花些时间学习 UNIX 的工作方式。
+从其他类 UNIX 环境迁移到 FreeBSD 的用户会发现 FreeBSD 与之相似。而非 UNIX 用户，例如 Windows® 用户，则应预期需要额外花些时间学习 UNIX 的工作方式。
 
 ### 1.9. FreeBSD 能运行流行的开源软件吗？
 
@@ -112,19 +112,19 @@ FreeBSD 和 Linux 各有独立的开发社区、发布周期和系统架构，�
 
 ### 1.13. 可以在 FreeBSD 上运行 Linux 程序吗？
 
-可以。FreeBSD 提供了名为 *linuxulator* 的兼容层（[linux(4)](https://man.freebsd.org/cgi/man.cgi?query=linux&sektion=4&format=html)），使许多 Linux 程序能在 FreeBSD 上运行。借助该特性，无需专门的 Linux 环境即可执行大量 Linux 二进制文件。
+可以。FreeBSD 提供了名为 *linuxulator* 的兼容层（[linux(4)](https://man.freebsd.org/cgi/man.cgi?query=linux&sektion=4&format=html)），使许多 Linux 程序能在 FreeBSD 上运行。借助该特性，无需专门的 Linux 环境即可运行各类 Linux 二进制程序。
 
 不过需要注意的是，许多广泛使用的开源软件**都有原生 FreeBSD 版本**，可通过 Ports 和软件包系统获取。
 
 ## 2. 安装 FreeBSD
 
-安装 FreeBSD 是发挥这款强大开源操作系统能力的第一步。本节提供获取 FreeBSD 的基本信息、详细的安装说明，并介绍 FreeBSD-CURRENT 与 FreeBSD-STABLE 等概念。此外还讨论发布与快照计划、安装后配置工具、软件包搜索方法，并解答关于软件包更新的常见问题。
+安装 FreeBSD 是发挥这款强大开源操作系统能力的第一步。本节提供获取 FreeBSD 的基本信息、详细的安装说明，并介绍 FreeBSD-CURRENT 与 FreeBSD-STABLE 等概念。此外还讨论发布与快照的时间安排、安装后配置工具、软件包搜索方法，并解答关于软件包更新的常见问题。
 
 ### 2.1. 我在哪里可以获取 FreeBSD？
 
 可以从 [FreeBSD 官方网站](https://www.freebsd.org/where/)免费下载 FreeBSD。
 
-此外，FreeBSD 还可能通过各镜像站点提供，确保全球用户都能便捷获取。[官方网站](https://www.freebsd.org/where/)是获取最新 FreeBSD 版本和更新最主要、最可靠的来源，是开始 FreeBSD 之旅的理想起点。
+此外，FreeBSD 还可能通过各镜像站点提供，确保全球用户都能获取。[官方网站](https://www.freebsd.org/where/)是获取最新 FreeBSD 版本和更新最主要、最可靠的来源，是开始 FreeBSD 之旅的理想起点。
 
 ### 2.2. 安装 FreeBSD 的说明在哪里？
 
@@ -144,11 +144,11 @@ FreeBSD-STABLE 是比 CURRENT 更稳定的开发分支。其中的代码在合�
 
 ### 2.5. FreeBSD 什么时候发布？
 
-发布工程团队 [re@FreeBSD.org](mailto:re@FreeBSD.org) 平均每 18 个月发布一个新的主版本，每 8 个月左右发布一个新的次版本。发布日期会提前公布，以便参与系统开发的人员知道各自的项目需要在何时完成并测试。每次发布前都会有一段测试期，以确保新增功能不会损害发布的稳定性。
+发布工程团队 [re@FreeBSD.org](mailto:re@FreeBSD.org) 平均约每 18 个月发布一个新的主版本，每 8 个月左右发布一个新的次版本。发布日期会提前公布，以便参与系统开发的人员知道各自的项目需要在何时完成并测试。每次发布前都会有一段测试期，以确保新增功能不会损害发布的稳定性。
 
 ### 2.6. FreeBSD 快照什么时候制作？
 
-FreeBSD 通常会为所有活跃开发的分支定期生成快照。这些快照记录了 FreeBSD 源代码及相关二进制软件包在某一时刻的状态。快照的生成频率可能有所不同，常见的是每周或每两周一次。这些快照让用户有机会获取 FreeBSD 的最新进展和更改，从而跟上项目的进展。
+FreeBSD 通常会为所有活跃开发的分支定期生成快照。这些快照记录了 FreeBSD 源代码及相关二进制软件包在某一时刻的状态。快照的生成频率可能有所不同，常见的是每周或每两周一次。这些快照让用户有机会获取 FreeBSD 的最新开发成果和变更，从而跟上项目的进展。
 
 ### 2.7. 有没有执行安装后配置任务的工具？
 
@@ -178,7 +178,7 @@ FreeBSD 支持的架构种类丰富，是适应多种硬件环境的灵活选择
 
 ### 3.2. FreeBSD 支持多大内存？
 
-作为操作系统，FreeBSD 通常能支持与其所运行平台相同容量的物理内存（RAM）。请注意，不同平台的内存上限不同。
+作为操作系统，FreeBSD 通常支持与其所运行平台相同容量的物理内存（RAM）。请注意，不同平台的内存上限不同。
 
 例如，`amd64` 平台最高支持 4 TB 物理内存。
 
@@ -223,7 +223,7 @@ FreeBSD 对 10 千兆以太网网卡提供有力支持，是高速网络环境�
 
 ### 4.1. 有哪些关于 FreeBSD 的好书？
 
-FreeBSD 爱好者与学习者可以找到许多介绍该操作系统的有价值的书籍，涵盖从 FreeBSD 基础到高级系统管理与开发的各类主题。
+FreeBSD 爱好者与学习者可以找到许多专门介绍该操作系统的书籍，涵盖从 FreeBSD 基础到高级系统管理与开发的各类主题。
 
 其中值得注意的有 Michael W. Lucas 所著的《Absolute FreeBSD: The Complete Guide To FreeBSD》，以及同样由他所著的《FreeBSD Mastery》系列等。这些资源为各层次用户提供宝贵的见解与知识，帮助他们掌握 FreeBSD 并充分发挥其潜力。
 
@@ -273,7 +273,7 @@ FreeBSD 爱好者与学习者可以找到许多介绍该操作系统的有价值
 
 ### 6.1. 为什么 `/bin/sh` 如此精简？FreeBSD 为什么不使用 bash 或其他 shell？
 
-许多人需要编写能在多种系统间移植的 shell 脚本。正因如此，POSIX® 对 shell 和工具命令作了详尽规定。大多数脚本用 POSIX shell（[sh(1)](https://man.freebsd.org/cgi/man.cgi?query=sh&sektion=1&format=html)）编写，若干重要的编程接口也规定使用 POSIX shell 来解释命令。由于 POSIX shell 被如此广泛、频繁地使用，因此它必须启动迅速、行为确定、内存占用小。
+许多人需要编写能在多种系统间移植的 shell 脚本。正因如此，POSIX® 对 shell 和工具命令作了详尽规定。大多数脚本用 POSIX shell（[sh(1)](https://man.freebsd.org/cgi/man.cgi?query=sh&sektion=1&format=html)）编写，若干重要的编程接口也规定使用 POSIX shell 来解释命令。POSIX shell 被如此广泛、频繁地使用，因此启动迅速、行为确定、内存占用小对它来说很重要。
 
 现有实现是我们为尽可能同时满足这些要求所作的最大努力。为保持 `/bin/sh` 小巧，我们没有提供其他 shell 拥有的许多便利功能。
 
@@ -325,13 +325,13 @@ bindkey ^[[3~ delete-char # 适用于 xterm
 
 FreeBSD 会主动将完全空闲、未曾使用的主内存页面移入交换空间，以便为活跃使用腾出更多主内存。这种大量使用交换空间的做法，通过将多余的空闲内存用于缓存来平衡。
 
-请注意，FreeBSD 在这方面虽属主动，但并不会在系统真正空闲时随意决定交换页面。因此，系统不会在闲置一整夜后被完全换出。
+请注意，FreeBSD 在这方面虽然主动，但并不会在系统真正空闲时随意决定交换页面。因此，系统不会在闲置一整夜后被完全换出。
 
 ### 6.8. 为什么即使运行的程序很少，top 显示的空闲内存也很少？
 
 简单的答案是：空闲内存就是被浪费的内存。
 
-程序未主动分配的内存，都会被 FreeBSD 内核用作磁盘缓存。[top(1)](https://man.freebsd.org/cgi/man.cgi?query=top&sektion=1&format=html) 中标记为 `Inact` 和 `Laundry` 的数值，是处于不同老化级别的缓存数据。这些缓存数据意味着系统不必再次访问慢速磁盘来获取最近访问过的数据，从而提高整体性能。通常，只要不是 *非常* 低，[top(1)](https://man.freebsd.org/cgi/man.cgi?query=top&sektion=1&format=html) 中 `Free` 内存的显示值较低反而是好事。
+程序未主动分配的内存，都会被 FreeBSD 内核用作磁盘缓存。[top(1)](https://man.freebsd.org/cgi/man.cgi?query=top&sektion=1&format=html) 中标记为 `Inact` 和 `Laundry` 的数值，是处于不同老化级别的缓存数据。这些缓存数据意味着系统不必再次访问慢速磁盘来获取最近访问过的数据，从而提高整体性能。通常，只要不是 *非常* 低，[top(1)](https://man.freebsd.org/cgi/man.cgi?query=top&sektion=1&format=html) 中 `Free` 内存的显示值较低是好事。
 
 ### 6.9. 那个可爱的小红家伙叫什么名字？
 
