@@ -9,8 +9,7 @@
 
 本项目包含对以下书籍的翻译：
 
-- *A project model for the FreeBSD Project*  《FreeBSD 项目模型》
-- *Frequently Asked Questions for FreeBSD* 《FreeBSD 常见问题解答
+- *Frequently Asked Questions for FreeBSD* 《FreeBSD 常见问题解答》（原文在 <https://docs.freebsd.org/en/books/faq/>）
 
 ---
 
