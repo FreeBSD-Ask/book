@@ -1,366 +1,356 @@
 # FreeBSD 常见问题解答
 
-- 原文：[Frequently Asked Questions for FreeBSD](https://docs.freebsd.org/en/books/faq/)
+## 商标
+
+FreeBSD 是 FreeBSD 基金会的注册商标。
+
+IEEE、POSIX 和 802 是电气电子工程师学会（Institute of Electrical and Electronics Engineers, Inc.）在美国的注册商标。
+
+Linux 是 Linus Torvalds 的注册商标。
+
+Microsoft、IntelliMouse、MS-DOS、Outlook、Windows、Windows Media 和 Windows NT 是 Microsoft Corporation 在美国和/或其他国家的注册商标或商标。
+
+NetBSD 是 NetBSD 基金会的注册商标。
+
+制造商和销售商常用某些名称来区分各自的产品，这些名称均被视为商标。当这些名称出现在本文档中，且 FreeBSD 项目知悉相关商标主张时，名称后会附上“™”或“®”符号。
 
 ## 摘要
 
-这是 FreeBSD 的常见问题解答（FAQ）。我们尽力使这个 FAQ 尽可能具有信息性。
+这是 FreeBSD 的常见问题解答（FAQ）。我们力求让这份 FAQ 尽可能翔实。
 
 ## 1. 介绍
 
-欢迎来到 FreeBSD 的世界！在本节中，我们将全面介绍 FreeBSD 的概念、起源、目标、使用场景以及背后的社区。
+欢迎来到 FreeBSD 的世界！本节将全面介绍 FreeBSD 是什么、它的起源、目标、使用场景，以及它背后的社区。
 
-了解其名称的由来，学习如何为这个项目做贡献，并在开源操作系统的背景下探索 FreeBSD 丰富的生态系统。
+你可以了解它名字的由来，学习如何为这个项目做贡献，并在开源操作系统的背景下探索 FreeBSD 丰富的生态系统。
 
 ### 1.1. 什么是 FreeBSD？
 
-FreeBSD 是一款多功能的开源类 UNIX® 操作系统，以其卓越的稳定性、安全性和性能著称。它由一群热心的志愿者社区开发，基于伯克利软件发行版（BSD）UNIX 操作系统。
+FreeBSD 是一款多用途的开源类 UNIX® 操作系统，以出色的稳定性、安全性和性能著称。它由一个专注的志愿者社区开发，基于伯克利软件发行版（BSD）UNIX 操作系统。
 
-FreeBSD 提供了一个强大且可定制的环境，适用于从服务器和嵌入式系统到桌面和网络设备的广泛应用。它对开源原则的承诺确保了透明和协作的开发过程，使 FreeBSD 成为那些寻求可靠且高度适应性操作系统的用户的可信选择。
+FreeBSD 提供强大且可定制的环境，适用于从服务器、嵌入式系统到桌面和网络设备的各种应用。它坚守开源原则，确保开发过程透明且协作顺畅，因而成为追求可靠且高度可适配操作系统的用户的可信之选。
 
 ### 1.2. 为什么叫 FreeBSD？
 
-“FreeBSD”这个名字来源于伯克利软件发行版（BSD）UNIX 操作系统，它以对开源软件世界的贡献而闻名。FreeBSD 中的“Free”表示它对自由和开源软件原则的承诺，赋予用户研究、修改和分发代码的自由。
+“FreeBSD”这个名字源于伯克利软件发行版（BSD）UNIX 操作系统，后者因对开源软件世界的贡献而闻名。FreeBSD 中的“Free”体现了它对自由及开源软件原则的坚守，赋予用户研究、修改和分发代码的自由。
 
-值得指出的是，“free”在这里有两种含义：一种是“免费”，另一种是“随心所欲”。
+值得一提的是，这里的“free”有两种含义：一是“免费”，二是“随心所欲”。
 
 ### 1.3. FreeBSD 项目的目标是什么？
 
-FreeBSD 项目的目标明确且坚定：提供一个高质量、开源的类 UNIX 操作系统，具有出色的性能、安全性和稳定性。
+FreeBSD 项目的目标清晰而坚定：提供一个高质量的开源类 UNIX 操作系统，在性能、安全性和稳定性方面表现优异。
 
-它旨在提供一个多用途平台，适用于从服务器和工作站到嵌入式系统等广泛的计算需求。FreeBSD 以强烈的开源原则为基础，营造了一个协作的环境，全球的开发者社区为操作系统的完善和改进做出了贡献。这种对质量、自由和可靠性的承诺，使 FreeBSD 在作为开源项目的持续成功中脱颖而出。
+它旨在提供一个多用途平台，满足从服务器、工作站到嵌入式系统乃至更广泛领域的计算需求。FreeBSD 的开发秉持坚定的开源原则，营造协作的环境，全球开发者社区的贡献共同塑造并完善这一操作系统。正是对质量、自由和可靠性的执着，让 FreeBSD 与众不同，并推动它作为开源项目不断取得成功。
 
-### 1.4. FreeBSD 适用于哪些使用场景？
+### 1.4. FreeBSD 适合哪些使用场景？
 
-FreeBSD 是一个多功能的操作系统，擅长于各种使用场景。它特别适用于服务器环境，在这些环境中，它的稳定性和性能使其成为 Web 主机、数据库和网络应用的流行选择。FreeBSD 强大的安全功能也使其成为防火墙和安全设备部署的强有力候选者。除了服务器，FreeBSD 还可以根据需求定制，以适应嵌入式系统和游戏控制台设备等专用环境。其适应性、可靠性和开源性质使 FreeBSD 成为各种计算需求的有力选择。
+FreeBSD 是一款多用途操作系统，在多种场景中表现出色。它尤其适合服务器环境：凭借稳定性和性能，它成为 Web 托管、数据库和网络应用的热门选择。FreeBSD 强大的安全功能也使它成为防火墙与安全设备部署的有力候选。除服务器之外，FreeBSD 还可以按需定制，用于嵌入式系统和游戏主机等专用环境。适应性、可靠性和开源属性，使 FreeBSD 成为满足各种计算需求的颇具吸引力的选择。
 
 ### 1.5. 谁负责 FreeBSD？
 
-FreeBSD 是项社区驱动的开源项目，具有去中心化的结构。其开发和维护由全球的志愿者、开发者和组织共同进行，他们合作以增强和扩展操作系统。
+FreeBSD 是一个社区驱动的开源项目，结构去中心化。它的开发与维护由全球专注的志愿者、开发者和组织共同承担，他们协作增强并扩展这一操作系统。
 
-FreeBSD 项目的关键决策，如项目的整体方向或谁有权将代码添加到源代码树，都是由一个由九人组成的选举核心团队做出的。
+FreeBSD 项目的关键决策，例如项目的整体方向、谁有权向源代码树添加代码，均由选举产生的九人核心团队做出。
 
-这种协作和社区驱动的方式是 FreeBSD 成功和长期稳定发展的基础。
+这种协作、社区驱动的方式，一直是 FreeBSD 作为可靠健壮的类 UNIX 操作系统取得成功并长久发展的根本。
 
-### 1.6. 如何为 FreeBSD 做贡献？我能做些什么？
+### 1.6. 如何为 FreeBSD 做贡献？我能帮上什么忙？
 
-我们接受各种形式的贡献：文档、代码甚至艺术作品。有关如何做出贡献的具体建议，请参见 [贡献 FreeBSD 文章](https://docs.freebsd.org/en/articles/contributing/)。
+我们接受各类贡献：文档、代码，甚至艺术作品。具体做法请参见[《为 FreeBSD 做贡献》](https://docs.freebsd.org/en/articles/contributing/)一文。
 
-感谢你的关注！
+感谢你有这份心意！
 
-### 1.7. FreeBSD 许可证有任何限制吗？
+### 1.7. FreeBSD 许可证有什么限制吗？
 
-FreeBSD 是根据 [BSD 许可证](https://www.freebsd.org/copyright/freebsd-license/) 分发的，这是一种宽松的许可证。
+FreeBSD 依据 [BSD 许可证](https://www.freebsd.org/copyright/freebsd-license/)分发，该许可证以宽松著称。
 
-该许可证对你如何使用 FreeBSD 设置了非常少的限制：
+它对 FreeBSD 的使用方式限制极少：
 
-* 不得声称是你编写的代码。
-* 如果它崩溃，不得起诉我们。
+* 不得声称这份代码是你写的。
+* 如果它出了问题，不得起诉我们。
 * 不得移除或修改许可证。
 
-该许可证意味着你可以自由修改、分发甚至出售 FreeBSD，而 **无需将你的修改作为开源发布**。然而，仍然有一些最低限度的条件，比如在分发 FreeBSD 时保留原始版权声明和免责声明。总体而言，BSD 许可证提供了高度的自由和灵活性，使 FreeBSD 成为各种应用和项目的有吸引力选择。
+该许可证意味着你可以自由修改、分发甚至出售 FreeBSD，而**无需将你的修改作为开源发布**。但仍有一些最低限度的条件，例如分发 FreeBSD 时保留原始版权声明和免责声明。总体而言，BSD 许可证提供了高度的自由与灵活性，使 FreeBSD 成为各类应用和项目颇具吸引力的选择。
 
-我们源代码树中的部分代码是根据 [GNU 通用公共许可证（GPL）](https://www.freebsd.org/copyright/COPYING) 或 [GNU 库通用公共许可证（LGPL）](https://www.freebsd.org/copyright/COPYING.LIB) 发布的，虽然它们有一些附加的条款，但通常是强调对访问的要求，而不是通常的相反要求。
+不过，源代码树中属于 [GNU 通用公共许可证（GPL）](https://www.freebsd.org/copyright/COPYING)或 [GNU 库通用公共许可证（LGPL）](https://www.freebsd.org/copyright/COPYING.LIB)的代码附带的条件略多一些，至少在强制开放访问这一点上如此，而通常的许可证恰恰相反。
 
 ### 1.8. FreeBSD 能替代我当前的操作系统吗？
 
-对于许多用户和管理员来说，答案是肯定的。但这个问题并不是那么简单。
+对许多用户和管理员来说，答案是肯定的。但这个问题远没有那么简单。
 
-FreeBSD 是一个功能强大且多用途的操作系统，能够替代或与许多其他操作系统共存，具体取决于用户和管理员的需求。然而，FreeBSD 是否能替代你当前的操作系统，取决于你的硬件、软件需求以及对 FreeBSD 的熟悉程度。
+FreeBSD 是一款强大且多用途的操作系统，可以根据用户和管理员的具体需求，替代许多其他操作系统，或与之共存。不过，FreeBSD 能否替代你当前的操作系统，取决于你的硬件、软件需求以及对 FreeBSD 的熟悉程度。
 
-尽管它提供了一个强大且功能丰富的替代方案，但在做出切换决定之前，评估你的特定使用案例和兼容性要求非常重要。
+它提供了健壮且功能丰富的替代方案，但在决定切换之前，务必评估你的具体使用场景和兼容性要求。
 
-如果某个应用程序仅在某个操作系统上可用，那么该操作系统不能仅仅被替代。
+如果某个应用程序只在某一种操作系统上提供，那么该操作系统就无法被简单地替代。
 
-从其他类 UNIX 环境迁移到 FreeBSD 的用户会发现 FreeBSD 相似。而非 UNIX 用户，如 Windows® 用户，应预期需要一些额外的时间来学习 UNIX 的工作方式。
+从其他类 UNIX 环境迁移到 FreeBSD 的用户会觉得 FreeBSD 很相似。而非 UNIX 用户，例如 Windows® 用户，则应预期需要额外花些时间学习 UNIX 的工作方式。
 
 ### 1.9. FreeBSD 能运行流行的开源软件吗？
 
-是的，FreeBSD 非常适合运行流行的开源软件。它与各种应用程序和库的兼容性使其成为那些希望部署和使用开源软件包的用户的理想选择。FreeBSD 提供了一个强大而稳定的环境，支持多种编程语言、数据库、Web 服务器和其他开源社区中常用的软件。其 Ports 和包系统简化了软件的安装和管理，确保用户可以轻松访问并运行他们喜欢的开源工具和应用程序，几乎无需麻烦。
+能，FreeBSD 非常适合运行流行的开源软件。它与大量应用程序和库兼容，因此对于那些希望部署和使用开源软件包的用户来说是个不错的选择。FreeBSD 提供健壮稳定的环境，支持开源社区常用的各种编程语言、数据库、Web 服务器和其他软件。它的 Ports 和软件包系统简化了这类软件的安装与管理，让用户可以轻松获取并运行自己喜欢的开源工具和应用程序，几乎毫无麻烦。
 
 ### 1.10. 如何在 FreeBSD 中安装软件？
 
-FreeBSD 提供了多种软件安装方法。最常见的一种方法是使用内置的 [pkg(8)](https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=8&format=html) 包管理器，通过该工具简化安装过程，直接获取并安装预构建的二进制包。另一种方法是通过 [Ports(7)](https://man.freebsd.org/cgi/man.cgi?query=ports&sektion=7&format=html) 集合从源代码编译并安装软件，这提供了一个灵活且可定制的安装方式。
+FreeBSD 提供多种软件安装方式。最常见的方式之一是使用内置的 [pkg(8)](https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=8&format=html) 包管理器，它会获取并安装预构建的二进制软件包，从而简化安装过程。另一种方式是通过 [ports(7)](https://man.freebsd.org/cgi/man.cgi?query=ports&sektion=7&format=html) 集合从源代码编译并安装软件，这种方式灵活且可定制。
 
-FreeBSD 的文档提供了详细的指南，确保用户能够轻松地为系统安装所需的软件。
+FreeBSD 的文档对两种方式都给出了详细指引，确保用户能轻松用所需软件扩展系统功能。
 
-### 1.11. FreeBSD、NetBSD、OpenBSD 和其他开源 BSD 操作系统之间有什么区别？
+### 1.11. FreeBSD、NetBSD、OpenBSD 和其他开源 BSD 操作系统有什么区别？
 
-FreeBSD、NetBSD、OpenBSD 和 DragonFly BSD 都是开源 BSD 家族的一部分，具有共同的类 UNIX 基础，但每个操作系统都有自己独特的重点和优先级。这些差异反映了每个项目的独特目标，虽然它们有相似之处，但它们的特定优势和重点满足了 BSD 生态系统中不同的使用场景和偏好。
+FreeBSD、NetBSD、OpenBSD 和 DragonFly BSD 都属于开源 BSD 家族，共享类 UNIX 基础，但各自有独特的侧重点和优先级。这些差异反映了各个项目独有的目标；它们虽有相似之处，但各自的特长与侧重点契合 BSD 生态系统中不同的使用场景和偏好。
 
 ### 1.12. FreeBSD 是 Linux® 发行版吗？
 
 不是，FreeBSD **不是** Linux 发行版。
 
-虽然 FreeBSD 和 Linux 都是类 UNIX 操作系统，并且有许多相似之处，但它们有各自不同的内核。Linux 使用 Linux 内核，而 FreeBSD 使用基于伯克利软件发行版（BSD）UNIX 操作系统的 FreeBSD 内核。
+FreeBSD 和 Linux 都是类 UNIX 操作系统，有许多相似之处，但两者内核不同。Linux 使用 Linux 内核，而 FreeBSD 使用基于伯克利软件发行版（BSD）UNIX 操作系统的 FreeBSD 内核。
 
-FreeBSD 和 Linux 各自有独立的开发社区、发布周期和系统架构，使它们成为独立的操作系统。
+FreeBSD 和 Linux 各有独立的开发社区、发布周期和系统架构，因此是彼此独立的操作系统。
 
-FreeBSD 提供了一些优势，包括不同的许可证模型、系统设计和用户空间工具，相比于 Linux 发行版有所不同。
+与 Linux 发行版相比，FreeBSD 有自己的优势，包括不同的许可证模式、系统设计和用户空间工具。
 
-### 1.13. 是否可以在 FreeBSD 上运行 Linux 程序？
+### 1.13. 可以在 FreeBSD 上运行 Linux 程序吗？
 
-是的，FreeBSD 提供了一个名为 *linuxulator* 的兼容层（[linux(4)](https://man.freebsd.org/cgi/man.cgi?query=linux&sektion=4&format=html)），使许多 Linux 程序能够在 FreeBSD 上运行。该功能使得无需专门的 Linux 环境，就能执行广泛的 Linux 二进制文件。
+可以。FreeBSD 提供了名为 *linuxulator* 的兼容层（[linux(4)](https://man.freebsd.org/cgi/man.cgi?query=linux&sektion=4&format=html)），使许多 Linux 程序能在 FreeBSD 上运行。借助该特性，无需专门的 Linux 环境即可执行大量 Linux 二进制文件。
 
-然而，需要注意的是，许多广泛使用的开源软件 **在 FreeBSD 上已经有本地版本**，可以通过 Ports 和包系统使用。
+不过需要注意的是，许多广泛使用的开源软件**都有原生 FreeBSD 版本**，可通过 Ports 和软件包系统获取。
 
 ## 2. 安装 FreeBSD
 
-安装 FreeBSD 是利用这一强大开源操作系统的第一步。本节提供了关于如何获取 FreeBSD 的基本信息，详细的安装说明，以及 FreeBSD-CURRENT 和 FreeBSD-STABLE 等概念的说明，还探讨了发布和快照计划、安装后配置工具、包搜索方法，并解答了有关包更新的常见问题。
+安装 FreeBSD 是发挥这款强大开源操作系统能力的第一步。本节提供获取 FreeBSD 的基本信息、详细的安装说明，并介绍 FreeBSD-CURRENT 与 FreeBSD-STABLE 等概念。此外还讨论发布与快照计划、安装后配置工具、软件包搜索方法，并解答关于软件包更新的常见问题。
 
 ### 2.1. 我在哪里可以获取 FreeBSD？
 
-可以从 [官方 FreeBSD 网站](https://www.freebsd.org/where/) 免费下载 FreeBSD。
+可以从 [FreeBSD 官方网站](https://www.freebsd.org/where/)免费下载 FreeBSD。
 
-此外，FreeBSD 还可能通过各种镜像站点提供，确保全球用户都能轻松访问。 [官方网站](https://www.freebsd.org/where/) 是获取最新 FreeBSD 版本和更新的主要且最可靠来源，是开始 FreeBSD 之旅的理想起点。
+此外，FreeBSD 还可能通过各镜像站点提供，确保全球用户都能便捷获取。[官方网站](https://www.freebsd.org/where/)是获取最新 FreeBSD 版本和更新最主要、最可靠的来源，是开始 FreeBSD 之旅的理想起点。
 
 ### 2.2. 安装 FreeBSD 的说明在哪里？
 
-可以在 [《FreeBSD 安装手册》](https://docs.freebsd.org/en/books/handbook/bsdinstall/) 中找到安装说明。
+安装说明见[《FreeBSD 手册》中的“安装 FreeBSD”章节](https://docs.freebsd.org/en/books/handbook/bsdinstall/)。
 
 ### 2.3. 什么是 FreeBSD-CURRENT？
 
-FreeBSD-CURRENT 代表 FreeBSD 操作系统的开发分支。它是 FreeBSD 中最前沿的版本，包含活跃的开发和实验性更改。
+FreeBSD-CURRENT 是 FreeBSD 操作系统的开发分支。它是 FreeBSD 最前沿的版本，活跃的开发工作在此展开。
 
-虽然它集成了最新的功能、改进和实验性更改，但它可能不像 FreeBSD-STABLE 或发布版本那样稳定。
+它汇集了最新特性、改进和实验性更改，但其稳定性可能不如 FreeBSD-STABLE 或正式发布版本。
 
-FreeBSD-CURRENT 是开发人员和爱好者贡献 FreeBSD 未来版本的一个平台，即使它偶尔会经历重大的变化，且 **不建议用于生产系统**。
+FreeBSD-CURRENT 为希望参与塑造 FreeBSD 未来、站在开发前沿的开发者与爱好者提供了平台；不过它偶尔会经历重大变化，**不建议用于生产系统**。
 
 ### 2.4. 什么是 FreeBSD-STABLE？
 
-FreeBSD-STABLE 分支相比 CURRENT 更稳定。它包含正在进一步测试和完善的代码，这些代码最终会被合并到 RELEASE 分支。STABLE 是那些希望跟踪 FreeBSD 开发，但又希望比 CURRENT 更稳定环境的用户的理想选择。
+FreeBSD-STABLE 是比 CURRENT 更稳定的开发分支。其中的代码在合并到 RELEASE 分支之前还要经过进一步测试与完善。对于希望跟进 FreeBSD 开发、但又偏好比 CURRENT 更稳定环境的用户，STABLE 是合适的选择。
 
-### 2.5. FreeBSD 发布由哪些内容组成？
+### 2.5. FreeBSD 什么时候发布？
 
-FreeBSD 发布工程团队 \[[re@FreeBSD.org](mailto:re@FreeBSD.org)] 每隔大约 18 个月发布一个新的主要版本，每隔大约 8 个月发布一个新的次要版本。发布日期会提前公布，以便系统开发人员知道他们的项目需要在何时完成并进行测试。每次发布之前都会进行一个测试期，以确保新增功能不会影响发布的稳定性。
+发布工程团队 [re@FreeBSD.org](mailto:re@FreeBSD.org) 平均每 18 个月发布一个新的主版本，每 8 个月左右发布一个新的次版本。发布日期会提前公布，以便参与系统开发的人员知道各自的项目需要在何时完成并测试。每次发布前都会有一段测试期，以确保新增功能不会损害发布的稳定性。
 
-### 2.6. FreeBSD 快照是什么时候制作的？
+### 2.6. FreeBSD 快照什么时候制作？
 
-FreeBSD 快照通常会在所有活跃开发的分支中按规律生成。这些快照捕捉了 FreeBSD 源代码和相关二进制包的某个时间点。快照的生成频率可能有所不同，但通常是每周或每两周一次。这些快照为用户提供了获取最新开发成果和更改的机会，帮助他们紧跟 FreeBSD 项目的进展。
+FreeBSD 通常会为所有活跃开发的分支定期生成快照。这些快照记录了 FreeBSD 源代码及相关二进制软件包在某一时刻的状态。快照的生成频率可能有所不同，常见的是每周或每两周一次。这些快照让用户有机会获取 FreeBSD 的最新进展和更改，从而跟上项目的进展。
 
-### 2.7. 是否有工具执行安装后的配置任务？
+### 2.7. 有没有执行安装后配置任务的工具？
 
-是的，[bsdconfig(8)](https://man.freebsd.org/cgi/man.cgi?query=bsdconfig&sektion=8&format=html) 提供了一个界面来配置 FreeBSD 的安装后设置。
+有。[bsdconfig(8)](https://man.freebsd.org/cgi/man.cgi?query=bsdconfig&sektion=8&format=html) 提供了一个友好界面，用于配置 FreeBSD 安装后的设置。
 
-### 2.8. 如何在 FreeBSD 中搜索安装软件？
+### 2.8. 如何在 FreeBSD 中搜索要安装的软件？
 
-通过内置的 [pkg(8)](https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=8&format=html) 包管理器和 `pkg search` 命令，可以轻松搜索要安装的软件。
+借助内置的 [pkg(8)](https://man.freebsd.org/cgi/man.cgi?query=pkg&sektion=8&format=html) 包管理器和 `pkg search` 命令，在 FreeBSD 中搜索要安装的软件变得很简单。
 
-用户可以使用此命令通过关键字、包名或描述搜索可用的软件包。这个功能帮助用户在广泛的 FreeBSD Ports 和包集合中快速定位所需的软件，简化了在 FreeBSD 系统上添加新应用和工具的过程。
+用户可以用该命令按关键字、软件包名称或描述搜索可用的软件包。这一功能帮助用户在庞大的 FreeBSD Ports 和软件包集合中快速找到所需软件，简化了向 FreeBSD 系统添加新应用和工具的过程。
 
-### 2.9. 为什么我的 FreeBSD 系统中没有最新的软件包？
+### 2.9. 为什么我的 FreeBSD 系统拿不到最新的软件包？
 
-在 FreeBSD 中，获取最新软件包的可用性可能受到多种因素的影响，包括包仓库更新的频率和使用的 FreeBSD 版本。
+FreeBSD 中最新软件包能否获取，受多种因素影响，包括软件包仓库的更新频率以及所使用的 FreeBSD 具体版本。
 
-还应注意，FreeBSD Ports 有两个分支。更新频率较高的分支叫做 `latest`，而更新较稳定的分支叫做 `quarterly`。要使用最新的软件包，必须配置 `latest` 分支。如何配置分支的信息可以在 [Ports 手册章节](https://docs.freebsd.org/en/books/handbook/ports/) 中找到。
+还应补充一点：FreeBSD Ports 有两个分支。更新最频繁的叫 `latest`，最稳定的叫 `quarterly`。要使用最新软件包，需要配置 `latest` 分支。分支的配置方法见[《FreeBSD 手册》的 Ports 章节](https://docs.freebsd.org/en/books/handbook/ports/)。
 
 ## 3. 硬件
 
-硬件部分探讨了 FreeBSD 与各种硬件配置的兼容性。内容包括支持的架构、最大 RAM 容量、处理器可扩展性、显卡兼容性、Wi-Fi 卡支持以及 10 千兆以太网网卡的支持。无论是计划在服务器、工作站还是专用硬件上部署 FreeBSD，本节提供了有关 FreeBSD 的能力和限制的信息，为硬件选择和配置提供了洞察。
+硬件一节探讨 FreeBSD 与各种硬件配置的兼容性。内容涵盖支持的架构、最大内存容量、处理器可扩展性、显卡兼容性、Wi-Fi 网卡支持以及对 10 千兆以太网网卡的支持。无论你计划在服务器、工作站还是专用硬件上部署 FreeBSD，本节都会介绍 FreeBSD 的能力与限制，为硬件选型和配置提供参考。
 
 ### 3.1. FreeBSD 支持哪些架构？
 
-FreeBSD 支持多种架构，使其成为各种硬件环境的灵活选择。支持的架构包括 `amd64`、`arm64`、`riscv` 等。
+FreeBSD 支持的架构种类丰富，是适应多种硬件环境的灵活选择。兼容范围包括 `amd64`、`arm64`、`riscv` 等架构。
 
-可以在 [平台页面](https://www.freebsd.org/platforms/) 上找到完整的支持架构列表。
+完整列表见[平台页面](https://www.freebsd.org/platforms/)。
 
-### 3.2. FreeBSD 支持多少 RAM？
+### 3.2. FreeBSD 支持多大内存？
 
-作为一个操作系统，FreeBSD 支持的物理内存（RAM）量通常取决于其运行的平台。不同平台的内存限制不同。
+作为操作系统，FreeBSD 通常能支持与其所运行平台相同容量的物理内存（RAM）。请注意，不同平台的内存上限不同。
 
-例如，`amd64` 平台支持最大 4TB 的物理内存。
+例如，`amd64` 平台最高支持 4 TB 物理内存。
 
 ### 3.3. FreeBSD 支持多少个处理器？
 
-FreeBSD 的处理器支持在不同架构之间有所不同。在 `amd64` 和 `arm64` 系统上，FreeBSD 可以有效利用最多 1024 个处理器。对于基于 `powerpc` 的系统，FreeBSD 支持最多 256 个处理器，而在 `risc-v` 系统上，它可以有效使用最多 16 个处理器。
+FreeBSD 对处理器的支持因架构而异。在 amd64 和 arm64 系统上，FreeBSD 可高效利用最多 1024 个处理器。对于基于 powerpc 的系统，FreeBSD 最多支持 256 个处理器；在 risc-v 系统上，最多可有效利用 16 个处理器。
 
 ### 3.4. FreeBSD 支持哪些显卡？
 
-FreeBSD 对流行的显卡厂商如 Intel®、AMD® 或 NVIDIA® 提供了良好的支持。
+Intel®、AMD® 和 NVIDIA® 等主流显卡厂商都得到良好支持。
 
-可以在 FreeBSD Wiki 上找到来自 [Intel](https://wiki.freebsd.org/Graphics/Intel-GPU-Matrix) 和 [AMD](https://wiki.freebsd.org/Graphics/AMD-GPU-Matrix) 的显卡支持列表。
+在 FreeBSD Wiki 上可以找到 [Intel](https://wiki.freebsd.org/Graphics/Intel-GPU-Matrix) 和 [AMD](https://wiki.freebsd.org/Graphics/AMD-GPU-Matrix) 的受支持显卡列表。
 
 ### 3.5. FreeBSD 支持哪些无线网卡？
 
-了解 FreeBSD 与各种无线网卡的兼容性，使你可以轻松地将系统连接到无线网络。
+截至 2025 年，这一领域变化很快，建议查阅你所选[发行版](https://www.freebsd.org/releases/)的硬件兼容性列表。
 
-以下是已知在 FreeBSD 上运行良好的 USB 无线网卡设备列表：
+已知在 FreeBSD 上运行良好的 PCIe Wi-Fi 设备包括：
 
-* RT5370 USB 加密狗（支持 hostap 模式）
-* TP-Link TL-WDN3200（RT5592，[if\_run(4)](https://man.freebsd.org/cgi/man.cgi?query=if_run&sektion=4&format=html)）
+* 由 [iwlwifi(4)](https://man.freebsd.org/cgi/man.cgi?query=iwlwifi&sektion=4&format=html) 支持的 Intel 芯片组设备（自 FreeBSD 14.3 起支持高速率）
+* Realtek RTL8188CE Mini PCIe
+
+已知在 FreeBSD 上运行良好的 USB Wi-Fi 设备包括：
+
+* RT5370 USB 无线网卡（支持 hostap 模式）
+* TP-Link TL-WDN3200（RT5592，[if_run(4)](https://man.freebsd.org/cgi/man.cgi?query=if_run&sektion=4&format=html)）
 * TP-Link TL-WN725N v2（RTL8188EU，[rtwn(4)](https://man.freebsd.org/cgi/man.cgi?query=rtwn&sektion=4&format=html)）
 * TP-Link Archer T4U（RTL8812AU，[rtwn(4)](https://man.freebsd.org/cgi/man.cgi?query=rtwn&sektion=4&format=html)）
 * D-Link DWA-131（RTL8192CU，[rtwn(4)](https://man.freebsd.org/cgi/man.cgi?query=rtwn&sektion=4&format=html)）
 * D-Link DWA-171 rev A1（RTL8821AU，[rtwn(4)](https://man.freebsd.org/cgi/man.cgi?query=rtwn&sektion=4&format=html)）
 * ASUS USB-N10 NANO（RTL8188CUS，[rtwn(4)](https://man.freebsd.org/cgi/man.cgi?query=rtwn&sektion=4&format=html)）
 
-以下是已知在 FreeBSD 上运行良好的 Mini PCIe 无线网卡设备列表：
+### 3.6. FreeBSD 支持 10 千兆以太网网卡吗？
 
-* Realtek RTL8188CE Mini PCIe
+FreeBSD 对 10 千兆以太网网卡提供有力支持，是高速网络环境中的可行选择。FreeBSD 内核包含来自多家厂商的各类 10 千兆以太网适配器驱动，确保无缝集成与最佳网络性能。
 
-### 3.6. FreeBSD 是否支持 10 G 以太网网卡？
-
-FreeBSD 为 10 G 以太网网卡提供了强大的支持，使其成为高速网络环境中的一个可行选择。FreeBSD 内核包含来自多个厂商的各种 10 G 以太网适配器的驱动程序，确保无缝集成并优化网络性能。
-
-更多信息可以在 [FreeBSD Wiki](https://wiki.freebsd.org/Networking/10GbE) 上获取。
+更多信息见 [FreeBSD Wiki](https://wiki.freebsd.org/Networking/10GbE)。
 
 ## 4. 文档与支持
 
-本节提供了对那些希望深入了解 FreeBSD 的用户有价值的资源。内容涵盖了学习 FreeBSD 的推荐书籍、商业培训和支持渠道、了解 FreeBSD 内部结构的见解，以及在 FreeBSD 社区中寻求帮助的途径。
+本节为希望深入了解 FreeBSD 的用户提供有价值的资源。内容涵盖学习 FreeBSD 的推荐书籍、商业培训与支持渠道、了解 FreeBSD 内部结构的途径，以及在 FreeBSD 社区中寻求帮助的方法。
 
 ### 4.1. 有哪些关于 FreeBSD 的好书？
 
-FreeBSD 爱好者和学习者可以探索许多关于操作系统的有价值的书籍。这些书籍涵盖了从 FreeBSD 基础到高级系统管理和开发的各个方面。
+FreeBSD 爱好者与学习者可以找到许多介绍该操作系统的有价值的书籍，涵盖从 FreeBSD 基础到高级系统管理与开发的各类主题。
 
-一些值得注意的书籍包括 Michael W. Lucas 所著的《Absolute FreeBSD: The Complete Guide To FreeBSD》和他的《FreeBSD Mastery》系列等。这些资源为不同层次的用户提供了宝贵的见解和知识，帮助他们掌握 FreeBSD 并最大化其潜力。
+其中值得注意的有 Michael W. Lucas 所著的《Absolute FreeBSD: The Complete Guide To FreeBSD》，以及同样由他所著的《FreeBSD Mastery》系列等。这些资源为各层次用户提供宝贵的见解与知识，帮助他们掌握 FreeBSD 并充分发挥其潜力。
 
-除了这些书籍，FreeBSD 项目还制作了广泛的文档，可以在 [文档门户](https://docs.freebsd.org/) 中在线访问。
+除这些书籍外，FreeBSD 项目还制作了大量文档，可在[文档门户](https://docs.freebsd.org/)在线查阅。
 
-### 4.2. 我在哪里可以获得商业的 FreeBSD 培训和支持？
+### 4.2. 在哪里可以获得商业性的 FreeBSD 培训和支持？
 
-对于那些寻求专业 FreeBSD 培训和支持的人，有多家商业提供商提供定制服务。FreeBSD 项目维护了一个 [公司列表](https://www.freebsd.org/commercial/)，你可以从这些公司中获取支持。
+对于需要专业 FreeBSD 培训和支持的用户，多家商业服务商提供定制服务。FreeBSD 项目维护着一份[公司列表](https://www.freebsd.org/commercial/)，你可以向这些公司寻求支持。
 
-### 4.3. 如何深入了解 FreeBSD 的内部结构？
+### 4.3. 如何进一步了解 FreeBSD 的内部结构？
 
-要深入了解 FreeBSD 的内部工作机制，有兴趣的人可以阅读《The Design And Implementation Of The FreeBSD Operating System》。另一个有价值的资源是 [FreeBSD 架构手册](https://docs.freebsd.org/en/books/arch-handbook/)，该手册提供了关于 FreeBSD 架构、系统组织和设计原则的详细信息。
+要深入了解 FreeBSD 的内部工作机制，感兴趣的人可以阅读《The Design And Implementation Of The FreeBSD Operating System》等资源。另一个有价值的资源是[《FreeBSD 架构手册》](https://docs.freebsd.org/en/books/arch-handbook/)，其中详细介绍了 FreeBSD 的架构、系统组织与设计原则。
 
-此外，查看通过 FreeBSD 源代码仓库提供的 FreeBSD 源代码，也能为了解操作系统的核心组件提供宝贵的见解。
+此外，查阅 FreeBSD 源代码仓库中提供的源代码，也能为了解操作系统的核心组件提供宝贵的洞察。
 
-### 4.4. 如何在 FreeBSD 系统中寻求帮助？
+### 4.4. 在 FreeBSD 系统中如何寻求帮助？
 
-在 FreeBSD 系统中获取帮助非常简单。FreeBSD 提供了丰富的内置文档，可以通过 [man(1)](https://man.freebsd.org/cgi/man.cgi?query=man&sektion=1&format=html) 命令访问，这些文档包含有关各种命令和系统组件的全面信息。
+在 FreeBSD 系统中获取帮助很简单。FreeBSD 提供丰富的内置文档，可通过 [man(1)](https://man.freebsd.org/cgi/man.cgi?query=man&sektion=1&format=html) 命令访问，其中包含有关各种命令和系统组件的全面信息。
 
-此外，[FreeBSD 手册](https://docs.freebsd.org/en/books/handbook/) 也可供在线和本地访问，是深入指导的宝贵资源。
+此外，[《FreeBSD 手册》](https://docs.freebsd.org/en/books/handbook/)可在线查阅，也可在系统本地查阅，是获取深入指导的宝贵资源。
 
-如果遇到具体问题，可以通过 FreeBSD 社区的邮件列表、论坛或 IRC 寻求帮助，经验丰富的 FreeBSD 用户和开发人员可以提供及时的解决方案和见解。
+如果遇到具体问题，可以通过邮件列表、论坛或 IRC 向 FreeBSD 社区求助，经验丰富的 FreeBSD 用户和开发者会提供及时的解决方案与见解。
 
 ## 5. 社区问题
 
-本节介绍了与 FreeBSD 社区互动的方式。
+本节介绍与 FreeBSD 社区互动的方式。
 
-关注 FreeBSD IRC 频道，以便进行实时讨论，关注基于 Web 的论坛，分享见解，并获取 FreeBSD 邮件列表和新闻组的信息，用于深入讨论和新闻更新。
+你可以了解用于实时讨论的 FreeBSD IRC 频道、用于交流见解的 Web 论坛，以及用于深入讨论和获取新闻更新的 FreeBSD 邮件列表与新闻组。
 
-### 5.1. 是否有 FreeBSD IRC（互联网中继聊天）频道？
+### 5.1. 有 FreeBSD 的 IRC（互联网中继聊天）频道吗？
 
-是的，大多数主要的 IRC 网络都有 FreeBSD 聊天频道，FreeBSD wiki 上列出了一个最新的 [IRC 频道列表](https://wiki.freebsd.org/IRC/Channels)。
+有。大多数主流 IRC 网络都设有 FreeBSD 聊天频道，FreeBSD Wiki 上也维护着一份最新的 [IRC 频道列表](https://wiki.freebsd.org/IRC/Channels)。
 
-这些频道各自独立，没有相互连接。由于它们的聊天风格不同，可以尝试每个频道，找到最适合你聊天风格的一个。
+这些频道彼此独立，互不相连。由于各自的聊天风格不同，不妨逐个尝试，找到适合你的那一个。
 
-### 5.2. 是否有任何基于 Web 的论坛可以讨论 FreeBSD？
+### 5.2. 有讨论 FreeBSD 的 Web 论坛吗？
 
-官方的 FreeBSD 论坛位于 [FreeBSD 论坛首页](https://forums.freebsd.org/)。
+官方 FreeBSD 论坛位于 [FreeBSD 论坛首页](https://forums.freebsd.org/)。
 
-### 5.3. 我在哪里可以找到 FreeBSD 邮件列表的信息？
+### 5.3. 在哪里可以找到 FreeBSD 邮件列表的信息？
 
-公共邮件列表可以在 [FreeBSD 邮件列表](https://lists.freebsd.org/) 中找到。
+公开邮件列表见 [FreeBSD 邮件列表](https://lists.freebsd.org/)。
 
 ## 6. 其他问题
 
-探索一系列有关 FreeBSD 的有趣且实用的问题，涵盖从 Shell 选择到系统怪癖，甚至 FreeBSD 宠物的名字等话题。
+本节汇集了有关 FreeBSD 的各种有趣而实用的问题，从 shell 选择到系统怪癖，甚至还有 FreeBSD 宠物的名字。
 
-### 6.1. 为什么 `/bin/sh` 如此简洁？为什么 FreeBSD 不使用 bash 或其他 shell？
+### 6.1. 为什么 `/bin/sh` 如此精简？FreeBSD 为什么不使用 bash 或其他 shell？
 
-许多人需要编写可以在多个系统之间移植的 Shell 脚本。这就是为什么 POSIX® 详细规定了 shell 和工具命令。大多数脚本都是用 Bourne shell（[sh(1)](https://man.freebsd.org/cgi/man.cgi?query=sh&sektion=1&format=html)）编写的，因为多个重要的编程接口规定使用 Bourne shell 来解释命令。由于 Bourne shell 被如此广泛和频繁地使用，确保其启动迅速、行为可预测且内存占用小就显得尤为重要。
+许多人需要编写能在多种系统间移植的 shell 脚本。正因如此，POSIX® 对 shell 和工具命令作了详尽规定。大多数脚本用 POSIX shell（[sh(1)](https://man.freebsd.org/cgi/man.cgi?query=sh&sektion=1&format=html)）编写，若干重要的编程接口也规定使用 POSIX shell 来解释命令。由于 POSIX shell 被如此广泛、频繁地使用，因此它必须启动迅速、行为确定、内存占用小。
 
-现有的实现是我们尽最大努力在满足这些要求的同时，保持 `/bin/sh` 尺寸小巧。为了保持 `/bin/sh` 简洁，我们没有提供其他 shell 所有的便利功能。
+现有实现是我们为尽可能同时满足这些要求所作的最大努力。为保持 `/bin/sh` 小巧，我们没有提供其他 shell 拥有的许多便利功能。
 
-这也是为什么像 `bash`、`scsh`、[tcsh(1)](https://man.freebsd.org/cgi/man.cgi?query=tcsh&sektion=1&format=html) 和 `zsh` 等功能更丰富的 shell 可供选择的原因。
+正因如此，功能更丰富的 shell 如 `bash`、`scsh`、[tcsh(1)](https://man.freebsd.org/cgi/man.cgi?query=tcsh&sektion=1&format=html)、`zsh` 才可供选用。
 
 ### 6.2. 如何在 sh 和 csh 中使用删除键？
 
-对于 Bourne Shell，请将以下内容添加到 **\~/.shrc** 文件：
+对于 [sh(1)](https://man.freebsd.org/cgi/man.cgi?query=sh&sektion=1&format=html)，将以下行添加到 **~/.shrc**：
 
-```
-bind ^[[3~ ed-delete-next-char # 对于 xterm
-```
-
-对于 C Shell，请将以下内容添加到 **\~/.cshrc** 文件：
-
-```
-bindkey ^[[3~ delete-char # 对于 xterm
+```sh
+bind ^[[3~ ed-delete-next-char # 适用于 xterm
 ```
 
-### 6.3. 我忘记了 root 密码！该怎么办？
+对于 [csh(1)](https://man.freebsd.org/cgi/man.cgi?query=csh&sektion=1&format=html)，将以下行添加到 **~/.cshrc**：
 
-不要慌张！重启系统，在 `Boot:` 提示符下输入 `boot -s` 进入单用户模式。当系统询问选择使用的 shell 时，按 Enter 键，会显示一个 # 提示符。输入 `mount -urw /` 来重新挂载根文件系统为读写模式，然后运行 `mount -a` 来重新挂载所有文件系统。运行 `passwd root` 来更改 `root` 密码，然后运行 [exit(1)](https://man.freebsd.org/cgi/man.cgi?query=exit&sektion=1&format=html) 继续启动系统。
+```sh
+bindkey ^[[3~ delete-char # 适用于 xterm
+```
+
+### 6.3. 我忘记了 root 密码！怎么办？
+
+别慌！重启系统，在引导加载器菜单中选择 `Boot Single User`，或在菜单中按 `Escape` 键并在加载器提示符下输入 `boot -s`，进入单用户模式。当系统询问使用哪个 shell 时，按 Enter 键，随后会显示 # 提示符。如果需要更改键盘布局，请运行 `kbdmap`，选择所需的布局并按 Enter 键确认。输入 `mount -urw /` 将根文件系统重新挂载为读写模式。要重新挂载其余所有文件系统，UFS 文件系统运行 `mount -a`，ZFS 则运行 `zfs mount -a`。运行 `passwd root` 修改 `root` 密码，然后运行 `exit` 继续引导。
 
 >**技巧**
 >
-> 如果在进入单用户模式时仍然被要求提供 `root` 密码，这意味着控制台在 **/etc/ttys** 中被标记为 `insecure`。在这种情况下，你需要从 FreeBSD 安装盘启动，选择安装过程开始时的 **Live CD** 或 **Shell**，然后执行上述命令。此时需要挂载特定的分区，然后进行 chroot。例如，对于系统在 *ada0p1* 上，替换 `mount -urw /` 为 `mount /dev/ada0p1 /mnt; chroot /mnt`。 
+> 如果进入单用户模式时仍然提示输入 `root` 密码，说明该控制台在 **/etc/ttys** 中被标记为 `insecure`。此时需要从 FreeBSD 安装盘引导，在安装过程开始时选择 **Live CD** 或 **Shell**，然后执行上述命令。这种情况下还需挂载特定分区，再 chroot 到该分区。例如，对于系统位于 *ada0p1* 的情况，将 `mount -urw /` 替换为 `mount /dev/ada0p1 /mnt; chroot /mnt`。
 
 >**技巧**
 >
-> 如果根分区无法在单用户模式下挂载，则可能是分区已加密，没有访问密钥就无法挂载它们。有关加密磁盘的更多信息，请参阅 FreeBSD [手册](https://docs.freebsd.org/en/books/handbook/disks/#disks-encrypting) 中关于加密磁盘的部分。
+> 如果无法从单用户模式挂载根分区，可能是这些分区已加密，没有访问密钥就无法挂载。更多信息请参阅[《FreeBSD 手册》](https://docs.freebsd.org/en/books/handbook/disks/#disks-encrypting)中关于加密磁盘的一节。
 
-### 6.4. 我在 rc.conf 或其他启动文件中犯了错误，现在因为文件系统是只读的，我无法编辑它。我该怎么办？
+### 6.4. 我在 rc.conf 或其他启动文件中出了错，现在因为文件系统是只读的而无法编辑。该怎么办？
 
-重启系统，在加载器提示符下输入 `boot -s` 进入单用户模式。当系统询问选择 shell 路径时，按 Enter 键，运行 `mount -urw /` 以重新挂载根文件系统为读写模式。你还需要运行 `mount -a -t ufs` 来挂载包含你常用编辑器的文件系统。如果编辑器在网络文件系统上，你可以手动配置网络，或者使用本地文件系统上的编辑器，比如 [ed(1)](https://man.freebsd.org/cgi/man.cgi?query=ed&sektion=1&format=html)。
+重启系统，在引导加载器菜单中选择 `Boot Single User`，或在菜单中按 `Escape` 键并在加载器提示符下输入 `boot -s`，进入单用户模式。当提示输入 shell 路径名时，按 Enter 键，然后运行 `mount -urw /` 将根文件系统重新挂载为读写模式。你可能还需要运行 `mount -a -t ufs`，以挂载你常用编辑器所在的文件系统。如果该编辑器位于网络文件系统上，可以先手动配置网络，再挂载网络文件系统；也可以改用本地文件系统上的编辑器，例如 [ed(1)](https://man.freebsd.org/cgi/man.cgi?query=ed&sektion=1&format=html)。
 
-为了使用全屏编辑器如 [vi(1)](https://man.freebsd.org/cgi/man.cgi?query=vi&sektion=1&format=html) 或 [emacs(1)](https://man.freebsd.org/cgi/man.cgi?query=emacs&sektion=1&format=html)，运行 `export TERM=xterm` 以便这些编辑器能够从 [termcap(5)](https://man.freebsd.org/cgi/man.cgi?query=termcap&sektion=5&format=html) 数据库中加载正确的数据。
+要使用 [vi(1)](https://man.freebsd.org/cgi/man.cgi?query=vi&sektion=1&format=html) 或 [emacs(1)](https://man.freebsd.org/cgi/man.cgi?query=emacs&sektion=1&format=html) 之类的全屏编辑器，请运行 `export TERM=xterm`，以便这些编辑器从 [termcap(5)](https://man.freebsd.org/cgi/man.cgi?query=termcap&sektion=5&format=html) 数据库加载正确的数据。
 
-执行这些步骤后，编辑 **/etc/rc.conf** 以修正语法错误。系统在内核启动信息之后显示的错误信息应指明文件中有问题的行号。
+完成上述步骤后，编辑 **/etc/rc.conf** 修正语法错误。内核启动信息之后紧接着显示的错误信息应指出文件中出错的行号。
 
-### 6.5. 系统中有多少可用的内存？
+### 6.5. 有多少空闲内存？
 
-有几种“空闲内存”的定义。最常见的是立即可用的内存量，这部分内存不需要回收已使用的内存。它是空闲页面队列的大小加上一些其他保留页面。此值可以通过 `vm.stats.vm.v_free_count` [sysctl(8)](https://man.freebsd.org/cgi/man.cgi?query=sysctl&sektion=8&format=html) 获取，并可以通过 [top(1)](https://man.freebsd.org/cgi/man.cgi?query=top&sekction=1&format=html) 显示。另一种“空闲内存”是用户空间进程可以使用的虚拟内存总量，这取决于交换空间和可用内存的总和。还有其他不同类型的“空闲内存”描述，但这些定义并不特别有用。更重要的是保持低的分页率，并避免耗尽交换空间。
+“空闲内存”有几种定义。最常见的一种是不回收已占用内存即可使用的内存量，也就是空闲页面队列的大小加上其他一些保留页面。该数值由 `vm.stats.vm.v_free_count` [sysctl(8)](https://man.freebsd.org/cgi/man.cgi?query=sysctl&sektion=8&format=html) 导出，例如可通过 [top(1)](https://man.freebsd.org/cgi/man.cgi?query=top&sektion=1&format=html) 显示。另一种“空闲内存”是用户空间进程可用的虚拟内存总量，取决于交换空间与可用内存之和。还可以给出其他“空闲内存”的定义，但为这些说法下定义意义不大；更重要的是保持较低的分页率，并避免耗尽交换空间。
 
-### 6.6. 我的时间不对，我该如何更改时区？
+### 6.6. 我的时间不对，如何更改时区？
 
 使用 [tzsetup(8)](https://man.freebsd.org/cgi/man.cgi?query=tzsetup&sektion=8&format=html)。
 
-### 6.7. 即使计算机有空闲内存，FreeBSD 仍然使用大量的交换空间，为什么？
+### 6.7. 即使计算机还有空闲内存，FreeBSD 仍使用大量交换空间，为什么？
 
-FreeBSD 会主动将完全空闲、未使用的内存页面移到交换空间中，以便让更多的主内存可供活动使用。这种对交换空间的重度使用是通过使用额外的空闲内存来缓存数据来平衡的。
+FreeBSD 会主动将完全空闲、未曾使用的主内存页面移入交换空间，以便为活跃使用腾出更多主内存。这种大量使用交换空间的做法，通过将多余的空闲内存用于缓存来平衡。
 
-需要注意的是，尽管 FreeBSD 在这方面是主动的，它并不会在系统真正空闲时随意决定交换页面。因此，系统不会在将其放置一夜之后完全被交换出去。
+请注意，FreeBSD 在这方面虽属主动，但并不会在系统真正空闲时随意决定交换页面。因此，系统不会在闲置一整夜后被完全换出。
 
-### 6.8. 为什么即使我运行的程序很少，`top` 显示的空闲内存很少？
+### 6.8. 为什么即使运行的程序很少，top 显示的空闲内存也很少？
 
-简单的答案是，空闲内存是浪费的内存。
+简单的答案是：空闲内存就是被浪费的内存。
 
-任何程序没有主动分配的内存都会被 FreeBSD 内核用作磁盘缓存。通过 [top(1)](https://man.freebsd.org/cgi/man.cgi?query=top&sektion=1&format=html) 显示的 `Inact` 和 `Laundry` 值是不同老化级别的缓存数据。这些缓存数据意味着系统不必再次访问慢速磁盘来获取它最近访问过的数据，从而提高了整体性能。通常，在 [top(1)](https://man.freebsd.org/cgi/man.cgi?query=top&sektion=1&format=html) 中显示的 `Free` 内存较低是好事，只要它不是 *非常* 低。
+程序未主动分配的内存，都会被 FreeBSD 内核用作磁盘缓存。[top(1)](https://man.freebsd.org/cgi/man.cgi?query=top&sektion=1&format=html) 中标记为 `Inact` 和 `Laundry` 的数值，是处于不同老化级别的缓存数据。这些缓存数据意味着系统不必再次访问慢速磁盘来获取最近访问过的数据，从而提高整体性能。通常，只要不是 *非常* 低，[top(1)](https://man.freebsd.org/cgi/man.cgi?query=top&sektion=1&format=html) 中 `Free` 内存的显示值较低反而是好事。
 
-### 6.9. 那个可爱的小红色家伙叫什么名字？
+### 6.9. 那个可爱的小红家伙叫什么名字？
 
-他没有名字，只叫 "BSD 守护神"。如果你非要给他起个名字，可以叫他 "beastie"。需要注意的是，“beastie” 发音为 "BSD"。
+他没有名字，只叫“BSD 守护进程”。如果你一定要给他起个名字，可以叫他“beastie”。注意，“beastie”的发音是“BSD”。
 
-更多关于 BSD 守护神的信息可以查看他的 [主页](http://www.mckusick.com/beastie/index.html)。
+关于 BSD 守护进程的更多信息，请访问他的[主页](https://www.mckusick.com/beastie/index.html)。
 
-### 6.10. 我可以使用 BSD 守护神的图像吗？
+### 6.10. 我可以使用 BSD 守护进程的图像吗？
 
-也许可以。BSD 守护神的版权归 Marshall Kirk McKusick 所有。请查看他的 [BSD 守护神图像使用声明](http://www.mckusick.com/beastie/mainpage/copyright.html) 了解详细的使用条款。
+也许可以。BSD 守护进程的版权归 Marshall Kirk McKusick 所有。请查阅他的[《BSD 守护进程图像使用声明》](https://www.mckusick.com/beastie/mainpage/copyright.html)，了解详细的使用条款。
 
-总之，图像可以以合适的方式用于个人用途，只要给出适当的归属。在商业上使用该标志之前，请联系 Kirk McKusick \[[mckusick@FreeBSD.org](mailto:mckusick@FreeBSD.org)]\(%[5Bmckusick@FreeBSD.org](mailto:5Bmckusick@FreeBSD.org)%5D(mailto\:mckusick\@FreeBSD.org)) 获得许可。可以在 [BSD 守护神主页](http://www.mckusick.com/beastie/index.html) 上找到更多细节。
+总之，只要给予适当署名，该图像可以以得体的方式用于个人用途。在商业使用该标志之前，请联系 Kirk McKusick（[mckusick@FreeBSD.org](mailto:mckusick@FreeBSD.org)）获得许可。更多细节请见 [BSD 守护进程主页](https://www.mckusick.com/beastie/index.html)。
 
-### 6.11. 为什么我需要关心自行车棚的颜色？
+### 6.11. 为什么我要关心自行车棚刷什么颜色？
 
-简短的回答是，你不需要关心。稍长的回答是，仅仅因为你能够建造一个自行车棚，并不意味着你应该因为不喜欢别人想涂的颜色而阻止他们建造。这是一个隐喻，意味着即使你知道足够多的东西，也不应该为每个小问题争论。有人评论过，改变所引发的噪音量与变化的复杂度成反比。
+最最简短的答案是：你不必关心。稍长一点的答案是：仅仅因为你有能力建造一个自行车棚，并不意味着你可以仅仅因为不喜欢别人打算刷的颜色，就阻止他们建造。这是一个比喻，说明你不必因为自己懂得够多，就对每个细枝末节都争辩一番。有人评论说，一项更改产生的噪声大小与其复杂程度成反比。
 
-更长且完整的答案是，在经历了一场关于 [sleep(1)](https://man.freebsd.org/cgi/man.cgi?query=sleep&sektion=1&format=html) 是否应该接受分数秒参数的漫长辩论后，Poul-Henning Kamp [phk@FreeBSD.org](mailto:phk@FreeBSD.org) 发布了一篇名为 [A bike shed (any color will do) on greener grass…](http://www.bikeshed.com/) 的长文。
+更长、更完整的答案是：在围绕 [sleep(1)](https://man.freebsd.org/cgi/man.cgi?query=sleep&sektion=1&format=html) 是否应接受小数秒参数进行了漫长的争论之后，Poul-Henning Kamp（[phk@FreeBSD.org](mailto:phk@FreeBSD.org)）发表了一篇题为[《A bike shed (any color will do) on greener grass...》](https://www.bikeshed.com)的长文。
 
-## 7. FreeBSD 趣闻
+## 7. 致谢
 
-从技术细节中休息一下，来享受 FreeBSD 的幽默一面。
-
-### 7.1. FreeBSD 多酷？
-
-1. *有没有人在运行 FreeBSD 时做过温度测试？*
-   没有，但我们曾在盲测志愿者身上进行过多次味觉测试，志愿者们在测试之前服用了 250 微克 LSD-25。35%的志愿者表示 FreeBSD 有点像橙色的味道，而 GNU/Linux® 则像紫色迷雾。没有一组提到温度上有任何显著差异。
-
-说真的，FreeBSD 使用了 ACPI（高级配置与电源接口），因此 FreeBSD 可以将 CPU 置于低功耗模式。
-
-### 7.2. 写入 **/dev/null** 的数据去哪了？
-
-它进入了 CPU 中的一个特殊数据汇聚点，在那里它被转化为热量并通过散热器/风扇组件排出。这就是为什么 CPU 冷却变得越来越重要的原因；随着人们习惯了更快的处理器，他们开始对数据变得漫不经心，越来越多的数据最终进入 **/dev/null**，导致 CPU 过热。
-
-如果删除 **/dev/null**（实际上是禁用了 CPU 数据汇聚点），你的 CPU 可能会变得更冷，但系统会因为积压的过多数据而变得不稳定，开始表现出异常行为。
-
-如果你有一个快速的网络连接，你可以通过读取 **/dev/random** 中的数据并将其发送到某个地方来帮助冷却 CPU；但是你可能会使网络连接过热，并且 **/** 目录也有可能过热，或者激怒你的 ISP，因为大多数数据将被他们的设备转化为热量，但他们通常有很好的散热，如果不过度使用，你应该没问题。
-
-### 7.3. 我的同事坐在电脑前太久了，我该如何捉弄他们？
-
-安装 [games/sl](https://cgit.freebsd.org/ports/tree/games/sl/) 并等待他们把 `sl` 错打成 `ls`。
-
-## 8. 致谢
-
-这份常见问题解答（FAQ）在过去几十年中经历了无数次修订和改进，得到了来自不同贡献者的帮助。
+在过去的几十年里，众多背景各异的贡献者无数次修订并改进了这份 FAQ。

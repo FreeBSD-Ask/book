@@ -1,8 +1,10 @@
 # FreeBSD 文档翻译项目--书籍部分
 
->**警告**
+>**说明**
 >
->除已校对部分外，本项目目前翻译错漏百出，不适合用于生产。
+>本书已依据 FreeBSD 官方文档当前版本（`179680868231202da3abbf7739cc82cb3049cdf1`，2026-10-29）全量重译，并逐句完成三审三校。
+>
+>欢迎通过 PR 报告错漏。上游英文文档更新后译文可能滞后，请以[英文原文](https://docs.freebsd.org/en/books/faq/)为准。
 >
 >本项目目前处于低维护状态，主要维护者因精力所限仅处理 PR。欢迎社区通过 PR 贡献力量。
 
@@ -10,6 +12,8 @@
 本项目包含对以下书籍的翻译：
 
 - *Frequently Asked Questions for FreeBSD* 《FreeBSD 常见问题解答》（原文在 <https://docs.freebsd.org/en/books/faq/>）
+
+英文源文本地存档在 `en/faq/_index.adoc`（`/en` 已列入 `.gitignore`，不纳入版本库），作为翻译与校对的唯一权威基准。翻译与校对规范见 [AGENTS.md](AGENTS.md)。
 
 ---
 
